@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*.jar"
+
+  [headers.values]
+    Content-Type = "application/java-archive"
+    Content-Disposition = "attachment"
